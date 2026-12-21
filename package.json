@@ -96,7 +96,7 @@
     "jose": "^5.10.0",
     "jspdf": "^4.2.1",
     "lenis": "^1.3.25",
-    "mammoth": "^1.12.0",
+    "mammoth": "^1.12.3",
     "nanoid": "^5.0.0",
     "next-auth": "^4.21.1",
     "nodemailer": "^9.0.1",
